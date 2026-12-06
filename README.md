@@ -4,7 +4,7 @@
 
 > **Fix mobile WeChat / iOS QuickLook (`OfficeImport`) rendering glitches for AI & `python-pptx` decks — zero AI tokens, 100% local, keeps `.pptx` fully editable.**
 
-![Before vs After in iPhone WeChat](assets/before-after-wechat.jpg)
+![Before vs After in iPhone WeChat](assets/before-after-wechat.svg)
 
 ---
 
@@ -105,7 +105,7 @@ wechat-safe-pptx/
 │   ├── droplet.applescript         # macOS 拖拽小工具源码
 │   └── build_macos_app.sh          # 一键构建 PPT微信修复器.app
 └── assets/
-    └── before-after-wechat.jpg     # 真机实测前后对比图
+    └── before-after-wechat.svg     # 微信预览修复前后对比图
 ```
 
 ---
