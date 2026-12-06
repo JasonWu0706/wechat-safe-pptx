@@ -1,0 +1,4 @@
+# Optional: enables automatic image normalization (CMYK/progressive JPEG -> baseline sRGB)
+# and macOS cover thumbnail replacement / HD PDF export.
+# Core OOXML structural & WeChat cross-slide bug fixes work with Python stdlib alone!
+Pillow>=9.0.0
